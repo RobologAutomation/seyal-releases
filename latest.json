@@ -1,21 +1,21 @@
 {
-    "version":  "1.1.0.6",
-    "build":  13,
-    "date":  "30 Nov 2026",
-    "notes":  "- Inventory Home starts with the store in numbers: items and their value, low stock, tools out, moves today\n- The Inventory menu bar is Home, Projects, Orders, Store, Scan, More\n- Take out no longer asks who takes it: it is whoever is signed in\n- A cart for several things: add each one, then take them all out (or put them in) together\n- Adding to a project\u0027s list searches the store as you type; what the store has is kept for the project, the rest goes to its request cart, which is checked and sent as one request to buy\n- Search shows matches from the first letters, with part number, rack and how many are free\n- Enter bought items (under More): scan or upload the invoice, type one item, or scan reel labels\n- What came is one simple list: change only what is different, type the bill\u0027s total, Add to store\n- A delivery reminder can be at any time, and can ring as an alarm in the phone\u0027s own Clock app\n- A purchase opened anywhere in Seyal is the same order page as in Inventory\n- The update box no longer closes by itself when Seyal starts\n- Loading shows grey shapes of the screen instead of a spinner\n- Windows: Seyal can be installed and updated with a setup program",
+    "version":  "1.1.0.7",
+    "build":  14,
+    "date":  "3 Dec 2026",
+    "notes":  "- An order can be edited at every stage, also after it came: supplier, what it is for, dates, the bill\u0027s total, note and its lines\n- Lines can be added, taken off and changed; a line cannot go below what already came, and a line something came of stays on the order\n- \"Edit the order\" is a button on the order (the pencil on the phone, beside More on Windows)\n- The order shows its history, and each edit says what it changed\n- The bill\u0027s total typed in \"what came\" is saved and shown as the order\u0027s value\n- An order with no rates and no bill total says \"No value yet\" instead of ₹0, and offers \"Add the total\"\n- The order shows \"Total with tax\" as on the bill, beside the sum of its lines\n- Editing after something came, and editing a received order, need the server update that goes with this version",
     "android":  {
-                    "url":  "https://github.com/RobologAutomation/seyal-releases/releases/download/v1.1.0.6/seyal.apk",
-                    "sha256":  "8d6a87ee72be33daa53a47e247e988b89a6b6f5925092de81e250f6b0ecb316d",
-                    "size":  84296007
+                    "url":  "https://github.com/RobologAutomation/seyal-releases/releases/download/v1.1.0.7/seyal.apk",
+                    "sha256":  "90e84115786c9e021e7e0610ab57562a2fda80bd2c141c913eb80cf727e29af2",
+                    "size":  84541767
                 },
     "windows":  {
-                    "url":  "https://github.com/RobologAutomation/seyal-releases/releases/download/v1.1.0.6/seyal-windows.zip",
-                    "sha256":  "e0297c36a7d64629b58c4d67283021241736a7a855e5c5ae74254fe299bbbe9e",
-                    "size":  15070509
+                    "url":  "https://github.com/RobologAutomation/seyal-releases/releases/download/v1.1.0.7/seyal-windows.zip",
+                    "sha256":  "de893ed00bfefb960d9c70c427d8f7becd700654e4423281ef62ef7c50264c89",
+                    "size":  15093456
                 },
     "windows_setup":  {
-                          "url":  "https://github.com/RobologAutomation/seyal-releases/releases/download/v1.1.0.6/seyal-setup.exe",
-                          "sha256":  "39dd636ba88ac3849adddbe19c22966c0b566e3f0e9f86327db20250e6a55db9",
-                          "size":  12730776
+                          "url":  "https://github.com/RobologAutomation/seyal-releases/releases/download/v1.1.0.7/seyal-setup.exe",
+                          "sha256":  "6a527d140888fb045975587378ff74e2207767be7425c090c3a30502cfd76f3f",
+                          "size":  12745441
                       }
 }
